@@ -1,0 +1,42 @@
+body{
+font-family: Arial;
+background:#f2f2f2;
+margin:0;
+}
+
+.titulo{
+background:#ff9b3d;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+.contenido{
+padding:30px;
+}
+
+.pregunta{
+background:#96c9ff;
+padding:20px;
+margin-bottom:20px;
+border-radius:8px;
+box-shadow:0 0 5px rgba(0,0,0,0.1);
+}
+
+button{
+padding:10px 15px;
+background:white;
+color:black;
+border:none;
+border-radius:5px;
+cursor:pointer;
+margin-top:10px;
+}
+
+button:hover{
+background:#ff9b3d;
+}
+
+p{
+margin-top:15px;
+}
